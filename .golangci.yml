@@ -1,0 +1,49 @@
+run:
+  timeout: 5m
+  go: '1.22'
+
+linters:
+  enable:
+    - errcheck
+    - gosimple
+    - govet
+    - ineffassign
+    - staticcheck
+    - unused
+    - gofmt
+    - goimports
+    - revive
+    - gosec
+    - misspell
+    - unconvert
+    - bodyclose
+    - contextcheck
+    - durationcheck
+    - exhaustive
+    - nilerr
+    - noctx
+    - prealloc
+    - tparallel
+    - unparam
+    - whitespace
+
+linters-settings:
+  goimports:
+    local-prefixes: github.com/afidyoga/go-restapi-boilerplate
+  revive:
+    rules:
+      - name: exported
+        severity: warning
+  gosec:
+    excludes:
+      - G401  # Allow MD5 in non-security contexts
+      - G501
+
+issues:
+  exclude-rules:
+    - path: _test\.go
+      linters:
+        - gosec
+        - unparam
+  max-issues-per-linter: 0
+  max-same-issues: 0

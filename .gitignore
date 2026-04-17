@@ -1,0 +1,41 @@
+# Binaries
+bin/
+tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test artifacts
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Environment
+.env
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Go workspace
+vendor/
+go.work
+go.work.sum
+
+# Swagger generated
+docs/docs.go
+docs/swagger.json
+docs/swagger.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
